@@ -1,0 +1,1 @@
+Apache-2.0 · All lab data is synthetic. For systems you own or are authorized to assess. · Black Hat and Black Hat Arsenal are trademarks of Informa Tech Holdings LLC; this project is not affiliated with or endorsed by Black Hat or Informa. · Not affiliated with Anthropic, PBC. · MITRE ATT&CK®, D3FEND™ and MITRE F3 are trademarks of The MITRE Corporation.
